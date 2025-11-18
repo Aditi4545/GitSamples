@@ -1,1 +1,3 @@
 Creating for request-REQ001
+
+Updating the file for req006
